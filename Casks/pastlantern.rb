@@ -1,9 +1,8 @@
 cask "pastlantern" do
-  version "1.0.2,46"
-  sha256 "50cc83ae2fb9d34bd4711465ec82c4ba003dfb8882be6407f723754af12c1289"
+  version "1.1.0,47"
+  sha256 "3496c6534e98e89cf63a9248e7d6bc4faadc388a0761237ee76202d401153917"
 
-  url "https://github.com/lludo/PastLantern/releases/download/#{version.csv.first}/Genealogy-#{version.csv.first}-#{version.csv.second}.zip",
-      verified: "github.com/lludo/PastLantern/"
+  url "https://github.com/lludo/PastLantern/releases/download/#{version.csv.first}/Genealogy-#{version.csv.first}-#{version.csv.second}.zip"
   name "PastLantern"
   desc "Native Mac genealogy app with local libraries, citations, and MCP support"
   homepage "https://pastlantern.com/"
